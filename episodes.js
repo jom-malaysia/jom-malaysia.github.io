@@ -514,5 +514,19 @@ window.EPISODES = [
     "omake": [],
     "no": 31,
     "title": "第31話"
+  },
+  {
+    "kind": "episode",
+    "id": "32",
+    "sort": 32.0,
+    "date": "",
+    "note": "",
+    "thumb": "images/32/_pages/_thumb.webp",
+    "honpen": [
+      "images/32/_pages/honpen_01.webp"
+    ],
+    "omake": [],
+    "no": 32,
+    "title": "第32話"
   }
 ];
