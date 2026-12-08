@@ -98,6 +98,7 @@ HP_CHAR_DIR = os.path.join(SRC, "HP用")
 CHAR_SLUG = {
     "タカシ": "takashi", "ヌル": "nur", "ケビン": "kevin",
     "ミヤタ": "miyata", "マユミ": "mayumi", "ハルト": "haruto", "リョウ": "ryo",
+    "ホノカ": "honoka", "アル": "al", "プリヤ": "priya",
 }
 
 
